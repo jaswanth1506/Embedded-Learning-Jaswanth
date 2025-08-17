@@ -1,0 +1,55 @@
+# ================================
+# Build and output files
+# ================================
+*.o
+*.out
+*.elf
+*.map
+*.lst
+*.bin
+*.hex
+*.eep
+
+# ================================
+# Arduino specific
+# ================================
+build/
+*.ino.cpp
+*.ino.d
+*.ino.elf
+*.ino.hex
+*.ino.bin
+
+# ================================
+# PlatformIO
+# ================================
+.pio/
+.vscode/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+
+# ================================
+# STM32CubeIDE / Keil uVision
+# ================================
+/Debug/
+/Release/
+/EWARM/
+/MDK-ARM/
+/.settings/
+*.uvguix*
+*.uvoptx
+*.uvprojx
+
+# ================================
+# Logs and temporary files
+# ================================
+*.log
+*.tmp
+
+# ================================
+# OS-generated files
+# ================================
+.DS_Store
+Thumbs.db
+desktop.ini
